@@ -1,0 +1,13 @@
+{
+  "name": "express-checkpoint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A three-page Express site available during working hours.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
